@@ -1,0 +1,30 @@
+{
+  "events": [
+    {
+      "id": "fresh-2026-01-20",
+      "title": "フレッシュ撮影会 1/20",
+      "location": "都内某所",
+      "description": "テストイベント",
+      "ticketPriceYen": 12000,
+      "cancelDeadlineHours": 24,
+      "slots": [
+        { "id": "s1", "startAt": "2026-01-20T10:00:00+09:00", "endAt": "2026-01-20T10:20:00+09:00", "capacity": 3 },
+        { "id": "s2", "startAt": "2026-01-20T10:20:00+09:00", "endAt": "2026-01-20T10:40:00+09:00", "capacity": 3 }
+      ]
+    },
+    {
+      "id": "fresh-2026-01-21",
+      "title": "フレッシュ撮影会 1/21",
+      "location": "都内某所",
+      "description": "テストイベント2",
+      "ticketPriceYen": 15000,
+      "cancelDeadlineHours": 24,
+      "slots": [
+        { "id": "s1", "startAt": "2026-01-21T14:00:00+09:00", "endAt": "2026-01-21T14:30:00+09:00", "capacity": 5 },
+        { "id": "s2", "startAt": "2026-01-21T14:30:00+09:00", "endAt": "2026-01-21T15:00:00+09:00", "capacity": 5 },
+        { "id": "s3", "startAt": "2026-01-21T15:00:00+09:00", "endAt": "2026-01-21T15:30:00+09:00", "capacity": 5 }
+      ]
+    }
+  ]
+}
+

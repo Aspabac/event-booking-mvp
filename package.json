@@ -1,0 +1,16 @@
+{
+  "name": "event-booking-mvp",
+  "version": "1.0.0",
+  "description": "イベント予約サービス MVP（デモ版）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["event", "booking", "reservation"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+
