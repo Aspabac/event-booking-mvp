@@ -142,18 +142,30 @@ npm start
 - `GET /reservation/:id` - 予約詳細
 - `GET /policy` - キャンセル規定
 
-## デプロイ手順（Railway）
+## デプロイ手順（Railway - 推奨）
 
-1. GitHubにリポジトリを作成してpush
-2. [Railway](https://railway.app/) にログイン
-3. "New Project" → "Deploy from GitHub repo"
-4. リポジトリを選択
-5. 自動デプロイが開始されます（Node.js自動検出）
-6. デプロイ完了後、Public URLを取得
+### 前提条件
+- GitHubリポジトリが作成済み: https://github.com/Aspabac/event-booking-mvp
+
+### 手順
+
+1. [Railway](https://railway.app/) にアクセスしてログイン（GitHubアカウントでログイン可能）
+2. ダッシュボードで **"New Project"** をクリック
+3. **"Deploy from GitHub repo"** を選択
+4. GitHubアカウントを接続（初回のみ）
+5. リポジトリ `Aspabac/event-booking-mvp` を選択
+6. Railwayが自動的にNode.jsを検出してデプロイを開始
+7. デプロイ完了後、プロジェクトの **Settings** → **Domains** で **"Generate Domain"** をクリックしてPublic URLを取得
+8. または、デプロイされたサービスの **Settings** → **Networking** でPublic URLを確認
 
 ### 環境変数
 
 Railwayでは自動的に `PORT` 環境変数が設定されます。コード内で `process.env.PORT` を使用しているため、追加設定は不要です。
+
+### デプロイ確認
+
+デプロイ完了後、以下のURLで動作確認してください：
+- `https://[your-app-name].railway.app/` - イベント一覧が表示されることを確認
 
 ## デプロイ手順（Render）
 
