@@ -33,6 +33,8 @@ npm start
 
 **公開URL**: [デプロイ後に更新]
 
+**GitHubリポジトリ**: https://github.com/Aspabac/event-booking-mvp
+
 ## 技術スタック
 
 - Node.js + Express
